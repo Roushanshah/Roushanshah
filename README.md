@@ -1,4 +1,5 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d91,100:2f6fdf&height=170&section=header&text=Roushan%20Kumar&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%7C%20Java%20%26%20Python%20%7C%20Agentic%20AI&descSize=17&descAlignY=58" />
+<h1 align="center">Hi, I'm Roushan Kumar 👋</h1>
+<h3 align="center">Backend Engineer | Java & Python | Agentic AI</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=2F6FDF&center=true&vCenter=true&width=720&lines=Software+Developer+%40+AlertEnterprise;Java+%2B+Spring+Boot+REST+APIs+and+microservices;Agentic+AI+with+LangChain%2C+LangGraph%2C+RAG+and+MCP;Connecting+Python+AI+services+to+Java+backends" alt="Typing intro" />
@@ -68,51 +69,6 @@ flowchart LR
 | **Testing** | JUnit, Mockito, Spring Boot Test |
 | **Tools** | Docker, Git, AWS, IntelliJ IDEA |
 
-## Featured projects
-
-<details open>
-<summary><b>OpsNexus: DevOps operations platform</b></summary>
-<br/>
-
-A microservices platform for managing service catalogs, environments, deployments and pipeline runs.
-
-```mermaid
-flowchart LR
-    UI[React + TypeScript<br/>dashboard] --> API[Spring Boot API<br/>Spring Security, multi-tenant RBAC]
-    API --> DB[(PostgreSQL)]
-    API --> C[(Redis cache)]
-    API -->|deployment events| KF[[Kafka]]
-    KF --> W[Deployment workers<br/>durable checkpoints, recovery]
-    W --> DB
-```
-
-- **Multi-tenant security:** authentication, role-based authorization and organization-level access control
-- **Reliable workflows:** deployment steps save durable checkpoints, so a failed worker resumes where it stopped
-- **Event-driven:** services communicate through Kafka, keeping them decoupled
-- **Stack:** Java, Spring Boot, Spring Security, Kafka, Redis, PostgreSQL, React, TypeScript, Docker
-
-</details>
-
-<details>
-<summary><b>Quickquip: real-time web application</b></summary>
-<br/>
-
-A full-stack app with live updates synchronized across connected clients using event-driven messaging.
-
-**Stack:** Next.js, TypeScript, Pusher
-
-</details>
-
-<details>
-<summary><b>EduLinker: online learning platform</b></summary>
-<br/>
-
-A learning platform with course management, content access, user authentication and ratings, backed by REST APIs.
-
-**Stack:** MongoDB, Express, React, Node.js, Redux
-
-</details>
-
 ## GitHub activity
 
 <p align="center">
@@ -122,5 +78,3 @@ A learning platform with course management, content access, user authentication 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Roushanshah&hide_border=true&theme=tokyonight" />
 </p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2f6fdf,100:0b3d91&height=90&section=footer" />
